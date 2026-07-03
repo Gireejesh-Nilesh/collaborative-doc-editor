@@ -1,0 +1,40 @@
+package com.coders.collab_doc_editor.dto;
+
+import jakarta.validation.constraints.NotBlank;
+import lombok.Data;
+
+public class LoginRequest {
+    @NotBlank(message = "Username or email is required")
+    private String usernameOrEmail;
+
+    @NotBlank(message = "Password is required")
+    private String password;
+
+	public LoginRequest() {
+		super();
+	}
+
+	public LoginRequest(@NotBlank(message = "Username or email is required") String usernameOrEmail,
+			@NotBlank(message = "Password is required") String password) {
+		super();
+		this.usernameOrEmail = usernameOrEmail;
+		this.password = password;
+	}
+
+	public String getUsernameOrEmail() {
+		return usernameOrEmail;
+	}
+
+	public void setUsernameOrEmail(String usernameOrEmail) {
+		this.usernameOrEmail = usernameOrEmail;
+	}
+
+	public String getPassword() {
+		return password;
+	}
+
+	public void setPassword(String password) {
+		this.password = password;
+	}
+    
+}

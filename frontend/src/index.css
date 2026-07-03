@@ -1,0 +1,6 @@
+@media (max-width: 968px) {
+  #contact > div {
+    grid-template-columns: 1fr !important;
+    gap: 3rem !important;
+  }
+}
